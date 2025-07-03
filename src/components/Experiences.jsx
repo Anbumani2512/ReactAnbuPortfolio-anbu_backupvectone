@@ -231,7 +231,7 @@ const Experiences = () => {
     {
       company: "Vectone Solutions Private Limited",
       role: "Fullstack Developer",
-      duration: "7 Months (28.08.2024 - Present)",
+      duration: "10 Months (28.08.2024 - Present)",
       tasks: [
         "Developed Carehome Audracare mobile app to manage resident records, shift schedules, and medication tracking.",
         "Implemented Chat and Meet functionalities in Worktual App for seamless communication and collaboration.",
