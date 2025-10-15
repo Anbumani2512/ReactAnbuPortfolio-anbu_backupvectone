@@ -40,7 +40,7 @@ const SocialLinks = () => {
           Resume <BsFillPersonLinesFill size={30} />
         </>
       ),
-      href: "Anbumani_updated_chennai_location.pdf_updated.pdf",
+      href: "Anbumani_bangalore_location.pdf",
       style: "rounded-br-md",
       download: true,
     },

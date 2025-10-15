@@ -63,8 +63,7 @@ const socialLinks = [
         <BsFillPersonLinesFill size={50} />
       </>
     ),
-    href: "/ANBUMANI .C_MCA_COMPUTER APPLICATIONS_2023_MERN STACK.pdf", 
-
+    href: "/Anbumani_bangalore_location.pdf", 
     download: true,
   },
 ];
