@@ -200,6 +200,9 @@ import vectoneimages2 from "../assets/experience/reamouting1.JPG";
 import Audracare from "../assets/experience/audracare.webp";
 import worktual from "../assets/experience/worktual.jpg";
 import carehomnebackend from "../assets/experience/nodejs.webp";
+import contactcenter from "../assets/experience/contactcenter.webp";
+
+
 
 const Experiences = () => {
   const portfolio = [
@@ -225,17 +228,28 @@ const Experiences = () => {
       demo: "https://app.worktual.co.uk/login",
       title: "Worktual Backend & Carehome Backend",
     },
+    {
+      id: 4,
+      src: contactcenter,
+      demo: "https://webtracking.worktual.co.uk/",
+      title: "Web Tracking Dashboard",
+      explanation:
+        "Developed and integrated backend services for the Web Tracking Dashboard using Node.js and MySQL. Implemented real-time user activity tracking, API-based analytics, and data streaming using Kafka for continuous event processing. Ensured secure data handling and optimized backend performance for scalability.",
+    },
+
   ];
 
   const experiences = [
     {
       company: "Vectone Solutions Private Limited",
       role: "Fullstack Developer",
-      duration: "10 Months (28.08.2024 - Present)",
+      duration: "1year + (28.08.2024 - Present)",
       tasks: [
         "Developed Carehome Audracare mobile app to manage resident records, shift schedules, and medication tracking.",
         "Implemented Chat and Meet functionalities in Worktual App for seamless communication and collaboration.",
         "Integrated RESTful APIs using Express.js, WebSockets for real-time communication, and Redis for caching.",
+        "Implemented Kafka in the Web Tracking website for real-time data streaming, continuous event processing, and user activity tracking.",
+        "Integrated Push Notifications in both Worktual and Carehome applications using Firebase Cloud Messaging (FCM) for Android and iOS platforms.",
       ],
       photos: [vectoneimages, vectoneimages1, vectoneimages2],
     },
@@ -257,6 +271,10 @@ const Experiences = () => {
   };
 
   return (
+    <div
+        name="about"
+        className="bg-gradient-to-b from-gray-800 to-black py-8 px-4 sm:px-6 md:px-0 h-full"
+      >
     <section className="bg-gradient-to-br from-gray-900 to-black py-12 px-4 md:px-16">
       <div className="max-w-6xl mx-auto">
         {/* Header Section */}
@@ -349,18 +367,9 @@ const Experiences = () => {
         </div>
       </div>
     </section>
+    </div>
   );
 };
 
 export default Experiences;
-
-
-
-
-
-
-
-
-
-
 

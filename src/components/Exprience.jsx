@@ -14,6 +14,7 @@ import Redux from "../assets/experience/Redux.png";
 import socket from "../assets/experience/socket.png";
 import redis from "../assets/experience/redis.png";
 import express from "../assets/experience/express.jpg";
+import kafka from "../assets/experience/kafka.png";
 
 
 const Exprience = () => {
@@ -109,6 +110,12 @@ const Exprience = () => {
       id: 15 ,
       src: express,
       title: "Express Js",
+      style: "shadow-green-800",
+    },
+    {
+      id: 16 ,
+      src: kafka,
+      title: "kafka Js",
       style: "shadow-green-800",
     },
  
